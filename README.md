@@ -1,55 +1,61 @@
 # Personal French Teacher AI Agents
 
-**Specialised AI Learning Systems · Professional Learning · Sports AI · Local-First**
+**Premium Professional French Learning Technologies**
 
-Personal French Teacher began in 2004 as a highly personalised French-language and intercultural training activity for international learners, executives and specialised professional audiences.
+Developed by Quantum Excellium.
 
-Today, that expertise has evolved into a portfolio of **specialised AI learning agents** designed as structured educational systems rather than generic chatbots.
+## Our vision
 
-## Professional AI Agents
+Specialised AI-assisted French language learning,
+combining professional practice, immersive scenarios
+and personalised learning experiences.
 
-**Business · Medical French · Aviation / Cabin Crew · Gastronomy · Fashion & French Chic · Artistic Practice**
+## PFT Signature Collection
 
-## Sports AI
+| Agent | Professional specialisation |
+|---|---|
+| Sky French AI | Aviation and cabin crew |
+| Business French AI | Business communication and negotiation |
+| Artistic French AI | Art and creative industries |
+| Fashion Chic AI | Fashion and luxury retail |
+| French Gastronomy AI | Gastronomy and hospitality |
 
-**Football · Tennis · Golf · Grand Racing**
+## Learning experience
 
-## Readiness / Mastery
+- Professional communication scenarios
+- Specialised language workshops
+- Personalised feedback and progress tracking
+- Recommended B1–B2 level for included workshops
+- French and English interface
+- Local practice after activation
 
-Structured multi-domain learning and readiness environments connecting specialist agents, targeted practice, learner progression and pressure-oriented preparation.
+AI-generated feedback is available when an AI model
+is enabled. Built-in pedagogical rules support
+practice without an AI model.
 
-## Design principles
+## Commercial licensing
 
-- Structured learning rather than open-ended chat alone
-- Specialised professional scenarios and terminology
-- Exercises, correction workflows and learner progression
-- Local-first and privacy-oriented configurations
-- Offline-compatible options depending on product configuration
-- BYOK options where applicable
-- Perpetual licence for the purchased software version
-- Optional third-party AI/API services may carry separate provider costs
+- Individual perpetual licence
+- EUR 2,000 including VAT in France, per agent
+- One-time payment
+- Windows 11 x64
+- Technical support by email
+- Enterprise and institutional enquiries welcome
 
-## Founder
+## Intellectual property
 
-**Catherine Marango**  
-Founder & Creator — Personal French Teacher AI Agents  
-Deep Tech Inventor — Quantum Excellium Marango
+These repositories provide institutional and
+commercial information about our products.
 
-**Engineering Intelligence. Securing Autonomy.**
+Proprietary software, technical documentation and
+implementation details are not distributed publicly.
 
-## Explore
+## Contact
 
-- Official platform: https://personalfrenchteacher.tech
-- Interactive collection: https://personalfrenchteacher.tech/collection/
-- Sports AI: https://sports.personalfrenchteacher.tech
+**Catherine Marango**
+Founder & Deep Tech Inventor — Quantum Excellium
 
-> Public repositories intentionally avoid enabling proprietary implementation details.
-
-## Proof
-- Verify an attestation issued by a PFT agent, offline, in one command: [pft-attestation-verify](https://github.com/PersonalFrenchTeacherAIAgents/pft-attestation-verify).
-- PFT agents run on the [QEC Local Core](https://github.com/Quantum-Architecture) (Quantum Excellium): the learner's
-  text never enters the audit ledger — only hashes; LLM spend is bounded; no network egress unless you opt in (BYOK).
-- Limits, in writing: PFT attestations are attestations of a language-and-communication programme completed under
-  protocol. They are not official certifications, diplomas, medical or sports qualifications.
-
-Personal French Teacher is a product line of Quantum Excellium L.L.C. (Wyoming) — https://quantumexcellium.com
+- [Personal French Teacher](https://personalfrenchteacher.com)
+- [Professional AI Agents](https://personalfrenchteacher.tech)
+- [Quantum Excellium](https://quantumexcellium.com)
+- [Business enquiries](mailto:pft_agents@quantumexcellium.com)
